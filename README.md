@@ -32,3 +32,13 @@ Homework 4
 
 - Обидві версії програми повертають словник, де ключ — це пошукове слово, а значення — список шляхів файлів, де це слово знайдено.
 
+
+## Results
+
+### Threading Results
+<img width="1716" height="953" alt="threading_result" src="https://github.com/user-attachments/assets/27c039c2-b157-4a5b-ae8b-ab056918daac" />
+
+
+### Multiprocessing Results
+<img width="1430" height="807" alt="multiprocessing-results" src="https://github.com/user-attachments/assets/29179736-6afa-46a7-8913-90c373fc3e4e" />
+

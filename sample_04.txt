@@ -1,0 +1,5 @@
+Initialization complete.
+warning: Network latency detected.
+Abort: Database connection lost.
+System reboot required to continue.
+Abort: Unable to load configuration file.
